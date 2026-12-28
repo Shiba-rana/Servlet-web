@@ -1,17 +1,26 @@
-import jakarta.servlet.ServletException;
-import jakarta.servlet.annotation.WebServlet;
-import jakarta.servlet.http.HttpServlet;
-import jakarta.servlet.http.HttpServletRequest;
-import jakarta.servlet.http.HttpServletResponse;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
 
 import java.io.IOException;
+import java.io.PrintWriter;
 
-@WebServlet("./register")
+@WebServlet("/register")
 public class FirstServlet extends HttpServlet {
-    private static final long serialVersionUID = 1L;
 
     @Override
     protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
-        super.doPost(req, resp);
+        String name = req.getParameter("username");
+        String city = req.getParameter("city");
+
+//        resp.setContentType("text/plain;charset=UTF-8");
+        PrintWriter writer = resp.getWriter();
+
+        writer.println("Hello " + name);
+        writer.println("You are from " + city);
+
+        writer.close();
     }
 }
