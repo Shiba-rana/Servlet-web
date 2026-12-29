@@ -8,6 +8,7 @@
     <h1>Servlet Web Project</h1>
     <p>Register to process your request.</p>
 
+    <h3>Register Form</h3>
     <form method="post" action="./register">
         <table>
             <tr>
@@ -19,7 +20,26 @@
                 <td><input type="text" name="city"></td>
             </tr>
             <tr>
-                <td bgcolor="#a52a2a" ><input type="submit" value="Register"></td>
+                <td><input type="submit" value="Register"></td>
+            </tr>
+        </table>
+    </form>
+
+    <br/>
+    <h3>Login Form</h3>
+
+    <form method="get" action="./login">
+        <table>
+            <tr>
+                <td>Username</td>
+                <td><input type="text" name="username"></td>
+            </tr>
+            <tr>
+                <td>City</td>
+                <td><input type="text" name="city"></td>
+            </tr>
+            <tr>
+                <td ><input type="submit" value="Login"></td>
             </tr>
         </table>
     </form>
